@@ -1,7 +1,7 @@
 # Proiect Inteligență Artificială – Predicția Prețurilor Imobiliare
 
 ## Autor
-Bosca Cristian Andrei 1731a
+Bosca Cristian Andrei 
 
 ## Descriere
 Proiectul folosește Machine Learning și Deep Learning pentru a prezice prețul locuințelor.  
